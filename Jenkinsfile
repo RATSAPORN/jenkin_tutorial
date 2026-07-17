@@ -1,9 +1,9 @@
 pipeline {
-    agent { docker { image 'maven:3.9.16-eclipse-temurin-21-alpine' } }
+    agent { docker { image 'golang:1.26.5-alpine3.24' } }
     stages {
         stage('build') {
             steps {
-                sh 'mvn --version'
+                sh 'go version'
             }
         }
     }
